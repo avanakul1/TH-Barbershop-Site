@@ -1,49 +1,1378 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17251e">
-<meta name="description" content="A thoughtful cut and a warm welcome at T&H Barbershop on King Street in Alexandria, Virginia.">
-<title>T&amp;H Barbershop — Alexandria, VA</title>
-<style>
-:root{--forest:#17251e;--green:#243a2e;--paper:#f3f0e8;--deep:#e8e3d8;--ink:#1d2822;--muted:#687067;--gold:#bc9861;--gold2:#d8bd8b;--white:#fffdf8;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--wrap:1200px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}::selection{background:var(--gold);color:var(--forest)}
-.skip{position:fixed;z-index:20;top:12px;left:12px;padding:12px 16px;background:white;transform:translateY(-160%)}.skip:focus{transform:none}.topline{padding:10px 20px;background:var(--forest);color:#eee9dc;text-align:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.topline strong{color:var(--gold2)}
-header{position:sticky;z-index:10;top:0;border-bottom:1px solid #1d28221a;background:#f3f0e8ee;backdrop-filter:blur(14px)}.nav{width:min(var(--wrap),calc(100% - 48px));height:78px;margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;color:var(--forest);text-decoration:none}.mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:15px var(--serif);letter-spacing:-.06em}.brand b{display:block;font:20px var(--serif);letter-spacing:-.04em}.brand small{display:block;margin-top:4px;color:var(--muted);font-size:8px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.links{display:flex;align-items:center;gap:30px}.links a{font-size:12px;font-weight:600;text-decoration:none;color:#4f574f}.links a:hover{color:var(--forest)}.links .call-nav{padding:13px 18px;border:1px solid var(--forest);color:var(--forest)}.menu{display:none;width:43px;height:43px;border:1px solid #1d282233;background:transparent;color:var(--forest)}
-.wrap{width:min(var(--wrap),calc(100% - 48px));margin:auto}.hero{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center;padding:72px 0 82px;min-height:640px}.eyebrow,.label{display:flex;align-items:center;gap:10px;margin-bottom:20px;color:#88734f;font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before,.label:before{content:"";width:21px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{margin-bottom:20px;color:var(--forest);font:400 clamp(56px,7vw,88px)/.98 var(--serif);letter-spacing:-.065em}h1 em{color:#987747}.hero-copy{max-width:460px;margin-bottom:28px;color:var(--muted);font-size:14px;line-height:1.85}.actions{display:flex;flex-wrap:wrap;gap:11px}.btn{min-height:51px;padding:0 20px;border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--forest);color:white}.primary:hover{background:#2a4235}.secondary{border-color:#1d282255;color:var(--forest)}.secondary:hover{border-color:var(--forest);background:#fff6}.proof{display:flex;align-items:center;gap:13px;margin-top:32px;color:var(--muted);font-size:10px;line-height:1.5}.stars{color:#a27e48;letter-spacing:.12em}.proof b{color:var(--ink);font-size:12px}
-.art{position:relative;min-height:500px;overflow:hidden;background:radial-gradient(ellipse at center,#bc986138,transparent 37%),linear-gradient(145deg,#294333,#17251e 65%,#101a14);color:var(--gold2)}.art:before{position:absolute;inset:20px;border:1px solid #d8bd8b55;content:""}.art svg{position:absolute;inset:65px 30px;width:calc(100% - 60px);height:calc(100% - 130px)}.art-top,.art-bottom{position:absolute;z-index:2;left:40px;right:40px;display:flex;justify-content:space-between;font-size:8px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.art-top{top:39px}.art-bottom{bottom:36px;color:#fff9}.stamp{position:absolute;z-index:2;top:90px;right:52px;width:68px;height:68px;border:1px solid #d8bd8b99;border-radius:50%;display:grid;place-items:center;text-align:center;font:10px/1.2 var(--serif);transform:rotate(9deg)}.art-note{position:absolute;z-index:2;bottom:83px;left:52px;color:#fffd;font:italic 18px/1.25 var(--serif)}
-.trust{background:var(--forest);color:white}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:23px 0}.trust-item{padding:8px 20px;border-right:1px solid #fff2;color:#fffc;font-size:10px;line-height:1.5}.trust-item:first-child{padding-left:0}.trust-item:last-child{border:0;padding-right:0}.trust-item b{display:block;color:white;font-size:11px}.trust-item i{color:var(--gold2);font:20px var(--serif);margin-right:8px}
-.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;padding:110px 0}.intro h2,.heading h2,.visit h2,.faq h2{margin:0;color:var(--forest);font:400 clamp(40px,4.5vw,58px)/1.04 var(--serif);letter-spacing:-.055em}.intro-body{padding-top:24px;max-width:570px}.intro-body p,.heading>p,.visit-copy>p{color:var(--muted);font-size:13px;line-height:1.85}.text-link{display:inline-flex;gap:10px;margin-top:8px;color:var(--forest);font-size:10px;font-weight:700;letter-spacing:.1em;text-decoration:none;text-transform:uppercase}.text-link span{color:#987747;font-size:16px}
-.services{padding:92px 0 100px;background:var(--deep)}.heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:38px}.heading h2{max-width:510px}.heading>p{max-width:345px;margin-bottom:4px}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #1d282233;border-bottom:1px solid #1d282233}.service{min-height:220px;padding:24px 22px 24px 0;border-right:1px solid #1d282222}.service+.service{padding-left:22px}.service:last-child{border:0}.service-num{display:block;margin-bottom:28px;color:#8b7653;font:13px var(--serif)}.service h3{margin-bottom:10px;color:var(--forest);font:400 23px var(--serif);letter-spacing:-.03em}.service p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}.fine{margin-top:15px;color:#777b73;font-size:9px}
-.listen{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:105px 0}.consult-art{position:relative;min-height:380px;background:#d9ded4;overflow:hidden}.consult-art:before{position:absolute;inset:23px;border:1px solid #29433833;content:""}.consult-art svg{position:absolute;inset:0;width:100%;height:100%}.consult-caption{position:absolute;left:40px;right:40px;bottom:35px;display:flex;align-items:end;justify-content:space-between;color:var(--forest)}.consult-caption b{font:400 25px/1.05 var(--serif);letter-spacing:-.04em}.consult-caption span{font-size:8px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.listen-copy h2{margin-bottom:18px;color:var(--forest);font:400 clamp(40px,4.5vw,58px)/1.02 var(--serif);letter-spacing:-.06em}.listen-copy>p{color:var(--muted);font-size:13px;line-height:1.85}.promises{margin:22px 0 0;padding:0;list-style:none}.promises li{padding:14px 0;border-top:1px solid #1d282226;color:#4e594f;font-size:11px;line-height:1.6}.promises li:before{content:"✳";margin-right:12px;color:#9d7b4c}
-.family{background:var(--green);color:white}.family-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:72px 0}.family h2{max-width:550px;margin-bottom:16px;color:white;font:400 clamp(39px,4.5vw,57px)/1.04 var(--serif);letter-spacing:-.055em}.family .label{color:var(--gold2)}.family p{max-width:470px;margin-bottom:24px;color:#fffb;font-size:12px;line-height:1.8}.family-mark{justify-self:end;width:min(100%,390px);padding:33px;border-left:1px solid #d8bd8b88;color:#fff;font:italic 29px/1.35 var(--serif)}.family-mark span{display:block;margin-top:22px;color:var(--gold2);font:700 9px var(--sans);letter-spacing:.16em;text-transform:uppercase}
-.reviews{padding:100px 0}.rating{display:flex;align-items:center;gap:12px;white-space:nowrap}.rating b{font:45px var(--serif);letter-spacing:-.06em}.rating span{color:var(--muted);font-size:9px;line-height:1.6}.rating em{display:block;color:#a27e48;font-style:normal;letter-spacing:.1em}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.review{min-height:210px;padding:23px;border:1px solid #1d282222;background:#fff9;display:flex;flex-direction:column}.review .stars{margin-bottom:16px;font-size:10px}.review blockquote{flex:1;margin:0 0 20px;color:#37453b;font:20px/1.4 var(--serif);letter-spacing:-.02em}.review cite{color:#777b72;font-size:8px;font-style:normal;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.visit-section{background:var(--deep)}.visit{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding:93px 0}.visit h2{margin-bottom:17px}.visit-copy>p{max-width:400px}.contact{display:flex;gap:12px;margin:17px 0;color:#555e55;font-size:11px;line-height:1.7;text-decoration:none}.contact i{width:19px;color:#987747;font:17px var(--serif);font-style:normal;text-align:center}.contact b{display:block;color:var(--forest);font-size:8px;letter-spacing:.15em;text-transform:uppercase}.visit-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.hours{align-self:center;padding:31px 35px;background:var(--white)}.hours h3{margin-bottom:18px;color:var(--forest);font:400 26px var(--serif)}.hours ul{margin:0;padding:0;list-style:none}.hours li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid #1d28221a;color:var(--muted);font-size:10px}.hours li b{color:var(--forest)}.hours small{display:block;margin-top:15px;color:#85877f;font-size:9px}
-.faq-section{padding:90px 0}.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:75px}.faq h2{max-width:350px}.faq-list{border-top:1px solid #1d282222}.faq-list details{border-bottom:1px solid #1d282222}.faq-list summary{position:relative;padding:18px 30px 18px 0;color:var(--forest);cursor:pointer;list-style:none;font:19px var(--serif)}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{position:absolute;right:0;content:"+";color:#987747;font:20px var(--sans)}.faq-list details[open] summary:after{content:"−"}.faq-list p{margin:0 0 18px;color:var(--muted);font-size:11px;line-height:1.8}
-.cta{padding:65px 22px;background:#e4ddcf;text-align:center}.cta .label{justify-content:center}.cta h2{max-width:670px;margin:0 auto 18px;color:var(--forest);font:400 clamp(42px,5.5vw,66px)/1.02 var(--serif);letter-spacing:-.06em}.cta p{margin-bottom:22px;color:var(--muted);font-size:12px}
-footer{padding:28px 24px;background:var(--forest);color:#fffb}.footer{width:min(var(--wrap),100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer b{color:white;font:19px var(--serif)}.footer small{display:block;margin-top:5px;color:var(--gold2);font-size:8px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.footer p{margin:0;font-size:9px;line-height:1.7;text-align:right}.footer a{color:var(--gold2);text-decoration:none}.mobile-call{display:none}
-:focus-visible{outline:2px solid #a27e48;outline-offset:4px}
-@media(max-width:850px){.hero{gap:40px}.art{min-height:430px}.trust-grid{grid-template-columns:repeat(2,1fr)}.trust-item:nth-child(2){border:0}.trust-item:nth-child(n+3){border-top:1px solid #fff2}.intro,.listen,.family-inner,.visit{gap:40px}.service-grid{grid-template-columns:repeat(2,1fr)}.service:nth-child(2){border-right:0}.service:nth-child(n+3){border-top:1px solid #1d282222}.service:nth-child(3){padding-left:0}.faq{gap:40px}}
-@media(max-width:650px){.topline{font-size:8px}.nav{width:calc(100% - 36px);height:68px}.menu{display:block}.links{position:absolute;top:68px;left:0;right:0;display:none;padding:8px 18px 16px;background:var(--paper);border-bottom:1px solid #1d282222}.links.open{display:flex;flex-direction:column;align-items:stretch;gap:0}.links a{padding:14px 4px;border-bottom:1px solid #1d28221a}.links .call-nav{margin-top:10px;text-align:center;border:1px solid var(--forest)}.wrap{width:calc(100% - 36px)}.hero{grid-template-columns:1fr;gap:35px;padding:50px 0 55px}.hero h1{font-size:clamp(57px,14vw,78px)}.art{min-height:105vw;max-height:470px}.art svg{inset:58px 18px;width:calc(100% - 36px);height:calc(100% - 116px)}.art-top,.art-bottom{left:30px;right:30px;font-size:7px}.stamp{top:74px;right:38px;width:58px;height:58px;font-size:8px}.art-note{bottom:73px;left:38px;font-size:16px}.trust-grid{padding:8px 0}.trust-item{padding:10px 7px!important;border-right:0!important}.trust-item:nth-child(odd){border-right:1px solid #fff2!important}.trust-item:nth-child(n+3){border-top:1px solid #fff2}.intro{grid-template-columns:1fr;gap:10px;padding:76px 0}.intro-body{padding-top:0}.services{padding:72px 0 78px}.heading{display:block;margin-bottom:27px}.heading>p{margin-top:14px}.service-grid{grid-template-columns:1fr}.service,.service+.service{min-height:0;padding:20px 0 22px;border-right:0;border-top:1px solid #1d282222}.service:first-child{border-top:0}.service-num{margin-bottom:13px}.listen{grid-template-columns:1fr;gap:36px;padding:74px 0}.consult-art{min-height:340px}.consult-caption{left:30px;right:30px;bottom:29px}.family-inner{grid-template-columns:1fr;gap:34px;padding:62px 0}.family-mark{justify-self:start;width:100%;padding:25px 0 0 25px;font-size:24px}.reviews{padding:75px 0}.reviews .heading{display:block}.rating{margin-top:20px}.review-grid{grid-template-columns:1fr}.review{min-height:180px}.visit{grid-template-columns:1fr;gap:35px;padding:72px 0}.hours{padding:25px 21px}.faq-section{padding:72px 0}.faq{grid-template-columns:1fr;gap:28px}.cta{padding:58px 19px}.footer{align-items:flex-start;flex-direction:column}.footer p{text-align:left}.mobile-call{position:fixed;z-index:9;bottom:13px;left:13px;right:13px;display:flex;min-height:50px;align-items:center;justify-content:center;gap:10px;background:var(--forest);box-shadow:0 8px 30px #0003;color:white;font-size:10px;font-weight:700;letter-spacing:.1em;text-decoration:none;text-transform:uppercase}body{padding-bottom:70px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251e">
+  <meta name="description" content="A thoughtful cut, a warm welcome, and a neighborhood barbershop feel. Visit T&H Barbershop on King Street in Alexandria, Virginia.">
+  <title>T&amp;H Barbershop — Alexandria, VA</title>
+  <style>
+    :root {
+      --forest: #17251e;
+      --forest-2: #20362b;
+      --paper: #f3f0e8;
+      --paper-deep: #e8e3d8;
+      --ink: #1d2822;
+      --muted: #747970;
+      --gold: #bc9861;
+      --gold-light: #d8bd8b;
+      --white: #fffdf8;
+      --line: rgba(29, 40, 34, .15);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --wrap: 1240px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    ::selection { background: var(--gold); color: var(--forest); }
+
+    .skip-link {
+      position: fixed;
+      z-index: 20;
+      top: 12px;
+      left: 12px;
+      padding: 12px 16px;
+      transform: translateY(-160%);
+      background: var(--white);
+      color: var(--forest);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .topline {
+      padding: 10px 24px;
+      background: var(--forest);
+      color: rgba(255, 253, 248, .76);
+      font-size: 10px;
+      letter-spacing: .16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .topline strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 10;
+      top: 0;
+      border-bottom: 1px solid rgba(29, 40, 34, .1);
+      background: rgba(243, 240, 232, .94);
+      backdrop-filter: blur(16px);
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(var(--wrap), calc(100% - 48px));
+      height: 82px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--forest);
+      text-decoration: none;
+    }
+    .brand-mark {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: 15px;
+      letter-spacing: -.06em;
+    }
+    .brand-name {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-family: var(--serif);
+      font-size: 20px;
+      letter-spacing: -.04em;
+      line-height: 1;
+    }
+    .brand-name small {
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: .21em;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 33px;
+    }
+    .nav-links a {
+      color: #4f574f;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover { color: var(--forest); }
+    .nav-links .nav-call {
+      padding: 13px 19px;
+      border: 1px solid var(--forest);
+      color: var(--forest);
+      letter-spacing: .02em;
+    }
+    .nav-links .nav-call:hover {
+      background: var(--forest);
+      color: var(--white);
+    }
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--forest);
+      cursor: pointer;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: clamp(42px, 7vw, 102px);
+      align-items: center;
+      width: min(var(--wrap), calc(100% - 48px));
+      min-height: 650px;
+      margin: 0 auto;
+      padding: 72px 0 82px;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 25px;
+      color: #73776d;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 660px;
+      margin-bottom: 21px;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: clamp(54px, 6.8vw, 89px);
+      font-weight: 400;
+      letter-spacing: -.065em;
+      line-height: .99;
+    }
+    h1 em {
+      color: #9a7747;
+      font-weight: 400;
+    }
+    .hero-copy {
+      max-width: 480px;
+      margin-bottom: 30px;
+      color: #646b62;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .button {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      padding: 0 21px;
+      border: 1px solid transparent;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary {
+      background: var(--forest);
+      color: var(--white);
+    }
+    .button-primary:hover { background: #2a4235; }
+    .button-secondary {
+      border-color: rgba(29, 40, 34, .28);
+      color: var(--forest);
+    }
+    .button-secondary:hover {
+      border-color: var(--forest);
+      background: rgba(255, 255, 255, .4);
+    }
+    .button-arrow { font-size: 16px; font-weight: 400; }
+    .hero-proof {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-top: 34px;
+    }
+    .hero-stars {
+      color: #a67e42;
+      font-size: 13px;
+      letter-spacing: .1em;
+    }
+    .hero-proof p {
+      margin: 0;
+      color: #797d74;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .hero-proof strong {
+      color: var(--ink);
+      font-size: 12px;
+    }
+
+    .hero-art {
+      position: relative;
+      min-height: 510px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 45%, rgba(188, 152, 97, .22), transparent 36%),
+        linear-gradient(145deg, #243b2f 0%, #17251e 63%, #101b15 100%);
+      color: var(--gold-light);
+    }
+    .hero-art::before {
+      position: absolute;
+      inset: 20px;
+      border: 1px solid rgba(216, 189, 139, .3);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-art::after {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 330px;
+      height: 330px;
+      border: 1px solid rgba(216, 189, 139, .14);
+      border-radius: 50%;
+      content: "";
+      transform: translate(-50%, -50%);
+    }
+    .art-topline, .art-bottomline {
+      position: absolute;
+      z-index: 2;
+      right: 40px;
+      left: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: rgba(255, 253, 248, .72);
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+    .art-topline { top: 41px; }
+    .art-bottomline { bottom: 39px; }
+    .art-topline span:last-child { color: var(--gold-light); }
+    .art-illustration {
+      position: absolute;
+      z-index: 1;
+      inset: 68px 45px 64px;
+      width: calc(100% - 90px);
+      height: calc(100% - 132px);
+    }
+    .art-stamp {
+      position: absolute;
+      z-index: 3;
+      top: 92px;
+      right: 58px;
+      display: grid;
+      width: 74px;
+      height: 74px;
+      place-items: center;
+      border: 1px solid rgba(216, 189, 139, .6);
+      border-radius: 50%;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 11px;
+      line-height: 1.2;
+      text-align: center;
+      transform: rotate(9deg);
+    }
+    .art-note {
+      position: absolute;
+      z-index: 3;
+      bottom: 88px;
+      left: 58px;
+      max-width: 155px;
+      color: rgba(255, 253, 248, .82);
+      font-family: var(--serif);
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.25;
+    }
+
+    .trust-strip {
+      background: var(--forest);
+      color: var(--white);
+    }
+    .trust-inner {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: min(var(--wrap), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 29px 0;
+    }
+    .trust-item {
+      display: flex;
+      min-height: 45px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 18px;
+      border-right: 1px solid rgba(255, 253, 248, .16);
+      text-align: left;
+    }
+    .trust-item:first-child { justify-content: flex-start; padding-left: 0; }
+    .trust-item:last-child { border: 0; justify-content: flex-end; padding-right: 0; }
+    .trust-icon {
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+    .trust-item span:last-child {
+      color: rgba(255, 253, 248, .7);
+      font-size: 10px;
+      letter-spacing: .04em;
+      line-height: 1.5;
+    }
+    .trust-item strong {
+      display: block;
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .section {
+      width: min(var(--wrap), calc(100% - 48px));
+      margin: 0 auto;
+    }
+    .intro {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      gap: 70px;
+      align-items: start;
+      padding: 120px 0 115px;
+    }
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      color: #857250;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .section-label::before {
+      width: 20px;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+    }
+    .intro h2, .section-heading h2, .visit-copy h2 {
+      margin-bottom: 0;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: clamp(39px, 4vw, 57px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: 1.05;
+    }
+    .intro-body {
+      max-width: 580px;
+      padding-top: 28px;
+    }
+    .intro-body p {
+      margin-bottom: 17px;
+      color: #626b62;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 6px;
+      color: var(--forest);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .text-link span { color: #9b7747; font-size: 17px; }
+
+    .services-section {
+      padding: 105px 0 116px;
+      background: var(--paper-deep);
+    }
+    .services-inner { width: min(var(--wrap), calc(100% - 48px)); margin: 0 auto; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 35px;
+      margin-bottom: 45px;
+    }
+    .section-heading h2 { max-width: 520px; }
+    .section-heading p {
+      max-width: 350px;
+      margin: 0 0 5px;
+      color: #6c7169;
+      font-size: 13px;
+      line-height: 1.75;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid rgba(29, 40, 34, .2);
+      border-bottom: 1px solid rgba(29, 40, 34, .2);
+    }
+    .service-card {
+      min-height: 250px;
+      padding: 27px 25px 25px 0;
+      border-right: 1px solid rgba(29, 40, 34, .17);
+    }
+    .service-card + .service-card { padding-left: 25px; }
+    .service-card:last-child { border-right: 0; }
+    .service-number {
+      display: block;
+      margin-bottom: 32px;
+      color: #8c7857;
+      font-family: var(--serif);
+      font-size: 13px;
+    }
+    .service-card h3 {
+      margin-bottom: 11px;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: 23px;
+      font-weight: 400;
+      letter-spacing: -.03em;
+    }
+    .service-card p {
+      margin: 0;
+      color: #6c7169;
+      font-size: 12px;
+      line-height: 1.75;
+    }
+    .service-note {
+      margin: 18px 0 0;
+      color: #777b73;
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    .listening {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+      padding: 112px 0;
+    }
+    .listening-art {
+      position: relative;
+      min-height: 420px;
+      overflow: hidden;
+      background: #d9ded4;
+    }
+    .listening-art::before {
+      position: absolute;
+      inset: 25px;
+      border: 1px solid rgba(32, 54, 43, .22);
+      content: "";
+    }
+    .listening-art svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .listening-note {
+      position: absolute;
+      right: 44px;
+      bottom: 42px;
+      left: 44px;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      color: var(--forest);
+    }
+    .listening-note strong {
+      max-width: 180px;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 400;
+      letter-spacing: -.04em;
+      line-height: 1.05;
+    }
+    .listening-note span {
+      padding-bottom: 3px;
+      color: #70786d;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+    .listening-copy { max-width: 480px; }
+    .listening-copy h2 {
+      margin-bottom: 19px;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: clamp(40px, 4vw, 58px);
+      font-weight: 400;
+      letter-spacing: -.06em;
+      line-height: 1.03;
+    }
+    .listening-copy > p {
+      margin-bottom: 27px;
+      color: #646b62;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+    .promise-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .promise-list li {
+      display: flex;
+      gap: 13px;
+      padding: 15px 0;
+      border-top: 1px solid var(--line);
+      color: #4e594f;
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .promise-list li::before {
+      flex: 0 0 16px;
+      color: #9d7b4c;
+      content: "✳";
+    }
+
+    .family-band {
+      position: relative;
+      overflow: hidden;
+      background: var(--forest-2);
+      color: var(--white);
+    }
+    .family-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 65px;
+      align-items: center;
+      width: min(var(--wrap), calc(100% - 48px));
+      min-height: 390px;
+      margin: 0 auto;
+      padding: 65px 0;
+    }
+    .family-copy .section-label { color: var(--gold-light); }
+    .family-copy h2 {
+      max-width: 570px;
+      margin-bottom: 18px;
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: clamp(39px, 4.2vw, 58px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: 1.04;
+    }
+    .family-copy p {
+      max-width: 490px;
+      margin-bottom: 24px;
+      color: rgba(255, 253, 248, .72);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .family-copy .button-secondary {
+      border-color: rgba(255, 253, 248, .45);
+      color: var(--white);
+    }
+    .family-copy .button-secondary:hover {
+      border-color: var(--white);
+      background: rgba(255, 255, 255, .08);
+    }
+    .reviews-section {
+      padding: 111px 0 117px;
+    }
+    .reviews-heading { margin-bottom: 42px; }
+    .rating-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 5px;
+    }
+    .rating-lockup .number {
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: 45px;
+      letter-spacing: -.06em;
+    }
+    .rating-lockup .detail {
+      color: #73776f;
+      font-size: 10px;
+      line-height: 1.5;
+    }
+    .rating-lockup .detail strong {
+      display: block;
+      color: #a27e48;
+      font-size: 12px;
+      letter-spacing: .1em;
+    }
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .review-card {
+      display: flex;
+      min-height: 245px;
+      flex-direction: column;
+      padding: 26px 27px 24px;
+      border: 1px solid rgba(29, 40, 34, .14);
+      background: rgba(255, 253, 248, .5);
+    }
+    .review-stars {
+      margin-bottom: 18px;
+      color: #a27e48;
+      font-size: 11px;
+      letter-spacing: .14em;
+    }
+    .review-card blockquote {
+      flex: 1;
+      margin: 0 0 23px;
+      color: #37453b;
+      font-family: var(--serif);
+      font-size: 20px;
+      letter-spacing: -.025em;
+      line-height: 1.42;
+    }
+    .review-card cite {
+      color: #777b72;
+      font-size: 9px;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .reviews-link { margin-top: 28px; }
+
+    .visit-section {
+      background: var(--paper-deep);
+    }
+    .visit-inner {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 80px;
+      width: min(var(--wrap), calc(100% - 48px));
+      margin: 0 auto;
+      padding: 108px 0 100px;
+    }
+    .visit-copy h2 { margin-bottom: 19px; }
+    .visit-copy > p {
+      max-width: 420px;
+      margin-bottom: 28px;
+      color: #626b62;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    .contact-line {
+      display: flex;
+      align-items: start;
+      gap: 13px;
+      margin: 19px 0;
+      color: #555e55;
+      font-size: 12px;
+      line-height: 1.7;
+      text-decoration: none;
+    }
+    .contact-line .symbol {
+      width: 19px;
+      color: #9a7747;
+      font-family: var(--serif);
+      font-size: 17px;
+      text-align: center;
+    }
+    .contact-line strong {
+      display: block;
+      color: var(--forest);
+      font-size: 9px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .visit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .hours-card {
+      align-self: center;
+      padding: 35px 38px;
+      background: var(--white);
+    }
+    .hours-card h3 {
+      margin-bottom: 23px;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 400;
+      letter-spacing: -.04em;
+    }
+    .hours-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 12px 0;
+      border-top: 1px solid rgba(29, 40, 34, .1);
+      color: #646b62;
+      font-size: 11px;
+    }
+    .hours-list li strong {
+      color: var(--forest);
+      font-weight: 600;
+    }
+    .hours-footnote {
+      margin: 17px 0 0;
+      color: #85877f;
+      font-size: 9px;
+      line-height: 1.6;
+    }
+
+    .faq-section { padding: 104px 0 110px; }
+    .faq-inner {
+      display: grid;
+      grid-template-columns: .72fr 1.28fr;
+      gap: 80px;
+      width: min(var(--wrap), calc(100% - 48px));
+      margin: 0 auto;
+    }
+    .faq-intro h2 {
+      max-width: 380px;
+      margin: 0;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: clamp(38px, 4vw, 53px);
+      font-weight: 400;
+      letter-spacing: -.055em;
+      line-height: 1.06;
+    }
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-list details { border-bottom: 1px solid var(--line); }
+    .faq-list summary {
+      position: relative;
+      padding: 19px 34px 19px 0;
+      color: var(--forest);
+      cursor: pointer;
+      font-family: var(--serif);
+      font-size: 19px;
+      letter-spacing: -.02em;
+      list-style: none;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      position: absolute;
+      top: 17px;
+      right: 1px;
+      color: #9b7747;
+      content: "+";
+      font-family: var(--sans);
+      font-size: 20px;
+      font-weight: 300;
+    }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details p {
+      max-width: 610px;
+      margin: -3px 0 19px;
+      color: #687067;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .final-cta {
+      padding: 70px 24px 73px;
+      background: #e4ddcf;
+      text-align: center;
+    }
+    .final-cta .section-label { justify-content: center; }
+    .final-cta h2 {
+      max-width: 670px;
+      margin: 0 auto 22px;
+      color: var(--forest);
+      font-family: var(--serif);
+      font-size: clamp(42px, 5.2vw, 67px);
+      font-weight: 400;
+      letter-spacing: -.06em;
+      line-height: 1.02;
+    }
+    .final-cta p {
+      margin-bottom: 25px;
+      color: #687067;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .site-footer {
+      padding: 32px 24px;
+      background: var(--forest);
+      color: rgba(255, 253, 248, .7);
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      width: min(var(--wrap), 100%);
+      margin: 0 auto;
+    }
+    .footer-brand {
+      color: var(--white);
+      font-family: var(--serif);
+      font-size: 19px;
+      letter-spacing: -.04em;
+    }
+    .footer-brand small {
+      display: block;
+      margin-top: 5px;
+      color: var(--gold-light);
+      font-family: var(--sans);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    .footer-note {
+      margin: 0;
+      font-size: 10px;
+      line-height: 1.6;
+      text-align: right;
+    }
+    .footer-note a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    .mobile-call {
+      display: none;
+    }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 2px solid #a27e48;
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        gap: 42px;
+        min-height: auto;
+        padding: 65px 0 70px;
+      }
+      .hero-art { min-height: 450px; }
+      .intro { gap: 38px; }
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-card:nth-child(2) { border-right: 0; }
+      .service-card:nth-child(3), .service-card:nth-child(4) {
+        border-top: 1px solid rgba(29, 40, 34, .17);
+      }
+      .service-card:nth-child(3) { padding-left: 0; }
+      .listening, .family-inner, .visit-inner, .faq-inner { gap: 42px; }
+      .family-inner { min-height: 350px; }
+    }
+    @media (max-width: 700px) {
+      .topline { padding: 9px 15px; font-size: 8px; }
+      .nav-wrap, .section, .hero, .trust-inner, .services-inner,
+      .family-inner, .visit-inner, .faq-inner {
+        width: min(100% - 36px, var(--wrap));
+      }
+      .nav-wrap { height: 70px; }
+      .menu-toggle { display: block; }
+      .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 7px 18px 17px;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { padding: 15px 4px; border-bottom: 1px solid var(--line); }
+      .nav-links .nav-call {
+        margin-top: 12px;
+        padding: 14px;
+        border: 1px solid var(--forest);
+        text-align: center;
+      }
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding: 54px 0 55px;
+      }
+      h1 { max-width: 560px; font-size: clamp(55px, 14vw, 82px); }
+      .hero-copy { font-size: 14px; }
+      .hero-art { min-height: min(112vw, 480px); }
+      .art-illustration { inset: 58px 22px 56px; width: calc(100% - 44px); height: calc(100% - 114px); }
+      .art-stamp { top: 75px; right: 43px; width: 64px; height: 64px; font-size: 9px; }
+      .art-note { bottom: 75px; left: 40px; font-size: 16px; }
+      .art-topline, .art-bottomline { right: 31px; left: 31px; font-size: 8px; }
+      .trust-inner { grid-template-columns: 1fr 1fr; padding: 10px 0; }
+      .trust-item, .trust-item:first-child, .trust-item:last-child {
+        justify-content: flex-start;
+        min-height: 66px;
+        padding: 8px 8px;
+        border-right: 0;
+      }
+      .trust-item:nth-child(odd) { border-right: 1px solid rgba(255, 253, 248, .16); }
+      .trust-item:nth-child(n+3) { border-top: 1px solid rgba(255, 253, 248, .16); }
+      .intro {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 78px 0;
+      }
+      .intro-body { padding-top: 9px; }
+      .services-section { padding: 76px 0 83px; }
+      .section-heading { display: block; margin-bottom: 31px; }
+      .section-heading p { margin-top: 17px; }
+      .service-grid { grid-template-columns: 1fr; }
+      .service-card, .service-card + .service-card {
+        min-height: auto;
+        padding: 21px 0 24px;
+        border-right: 0;
+        border-top: 1px solid rgba(29, 40, 34, .17);
+      }
+      .service-card:first-child { border-top: 0; }
+      .service-number { margin-bottom: 15px; }
+      .service-card h3 { margin-bottom: 7px; }
+      .listening {
+        grid-template-columns: 1fr;
+        gap: 42px;
+        padding: 78px 0;
+      }
+      .listening-art { min-height: 360px; }
+      .listening-note { right: 35px; bottom: 34px; left: 35px; }
+      .listening-note strong { font-size: 23px; }
+      .family-inner {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding: 66px 0;
+      }
+      .reviews-section { padding: 78px 0 82px; }
+      .reviews-heading { display: block; }
+      .rating-lockup { margin-top: 22px; }
+      .review-grid { grid-template-columns: 1fr; gap: 11px; }
+      .review-card { min-height: 200px; padding: 23px; }
+      .visit-inner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 78px 0;
+      }
+      .hours-card { padding: 28px 24px; }
+      .faq-section { padding: 78px 0; }
+      .faq-inner { grid-template-columns: 1fr; gap: 32px; }
+      .final-cta { padding: 62px 22px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .footer-note { text-align: left; }
+      .mobile-call {
+        position: fixed;
+        z-index: 9;
+        right: 14px;
+        bottom: 14px;
+        left: 14px;
+        display: flex;
+        min-height: 53px;
+        align-items: center;
+        justify-content: center;
+        gap: 11px;
+        background: var(--forest);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, .2);
+        color: var(--white);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+      body { padding-bottom: 72px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a><div class="topline">Alexandria, Virginia · <strong>Walk-ins welcome</strong> · Appointments available</div>
-<header><div class="nav"><a class="brand" href="#top" aria-label="T and H Barbershop home"><span class="mark">T&amp;H</span><span><b>T&amp;H Barbershop</b><small>King Street · Alexandria</small></span></a><button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="links">☰</button><nav class="links" id="links" aria-label="Main navigation"><a href="#about">Our shop</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a><a class="call-nav" href="tel:+15713125582">Call to book ↗</a></nav></div></header>
-<main id="main">
-<section class="hero wrap" id="top"><div><div class="eyebrow">A neighborhood chair since 1995</div><h1>Look sharp.<br>Feel <em>at home.</em></h1><p class="hero-copy">A fresh cut, a warm welcome, and a little time to yourself. Come in for a familiar favorite or talk through a new style with your barber.</p><div class="actions"><a class="btn primary" href="tel:+15713125582">Call to book ↗</a><a class="btn secondary" href="#visit">Walk in when it works</a></div><div class="proof"><span class="stars">★★★★★</span><span><b>4.6 out of 5</b><br>from 236 Google reviews</span></div></div>
-<div class="art" role="img" aria-label="Illustrated vintage barber chair in a deep green setting"><div class="art-top"><span>The T&amp;H experience</span><span>Alexandria, VA</span></div><div class="stamp">A GOOD<br>DAY FOR<br>A CUT</div><svg viewBox="0 0 460 500" fill="none" aria-hidden="true"><circle cx="230" cy="250" r="165" stroke="#D8BD8B" stroke-opacity=".22"/><circle cx="230" cy="250" r="145" stroke="#D8BD8B" stroke-opacity=".12" stroke-dasharray="2 9"/><path d="M230 75v22M230 403v22M55 250h22M383 250h22" stroke="#D8BD8B" stroke-opacity=".44"/><path d="M230 105c-69 0-126 56-126 125v14h252v-14c0-69-57-125-126-125Z" fill="#D8BD8B" fill-opacity=".08" stroke="#D8BD8B" stroke-width="2"/><path d="M126 240h208v39H126z" fill="#293B30" stroke="#D8BD8B" stroke-width="2"/><path d="M142 279v30c0 9 7 16 16 16h144c9 0 16-7 16-16v-30M153 325v21c0 7 6 13 13 13h128c7 0 13-6 13-13v-21" fill="#20352A" stroke="#D8BD8B" stroke-width="2"/><path d="M132 240v-15c0-6 5-11 11-11h184c6 0 11 5 11 11v15M143 233h-21c-13 0-23-10-23-23v-9c0-7 6-13 13-13h24M317 233h21c13 0 23-10 23-23v-9c0-7-6-13-13-13h-24M162 357v22c0 8-6 14-14 14h-13v10h190v-10h-13c-8 0-14-6-14-14v-22M230 402v26M179 428h102M230 428l-52 25M230 428l52 25" stroke="#D8BD8B" stroke-width="2"/><circle cx="170" cy="456" r="8" fill="#BC9861"/><circle cx="290" cy="456" r="8" fill="#BC9861"/><circle cx="230" cy="428" r="8" fill="#BC9861"/><path d="M170 456h120" stroke="#D8BD8B" stroke-width="2"/></svg><div class="art-note">A good cut<br>starts with a hello.</div><div class="art-bottom"><span>Good people · good cuts</span><span>Since ’95</span></div></div></section>
-<section class="trust"><div class="trust-grid wrap"><div class="trust-item"><i>✳</i><b>Since 1995</b>A neighborhood tradition</div><div class="trust-item"><i>✦</i><b>4.6 Google rating</b>236 customer reviews</div><div class="trust-item"><i>⌂</i><b>Walk-ins welcome</b>Appointments, too</div><div class="trust-item"><i>↗</i><b>Easy to get to</b>Free, ample parking</div></div></section>
-<section class="intro wrap" id="about"><div><div class="label">A little more than a haircut</div><h2>Your neighborhood shop, with room to settle in.</h2></div><div class="intro-body"><p>T&amp;H is an independent barbershop on King Street, built around the simple things: good conversation, thoughtful service, and a cut that feels like you.</p><p>Stop by between errands or make an appointment. Whether you’re a regular, trying a new look, or bringing your little one in for a first cut, you’ll find a friendly place to take a seat.</p><a class="text-link" href="#services">Find your next cut <span>↗</span></a></div></section>
-<section class="services" id="services"><div class="wrap"><div class="heading"><div><div class="label">The chair menu</div><h2>A good cut for the way you wear it.</h2></div><p>Not sure what to ask for? Bring a photo, tell us what you like, and talk it through with your barber.</p></div><div class="service-grid"><article class="service"><span class="service-num">01 / THE EVERYDAY</span><h3>Classic cuts</h3><p>A tidy trim, a shape-up, or a new look. Tell us what you’re after and we’ll get on the same page.</p></article><article class="service"><span class="service-num">02 / THE BLEND</span><h3>Fades &amp; tapers</h3><p>From a soft taper to a close fade, talk through the length and finish before the first snip.</p></article><article class="service"><span class="service-num">03 / THE FAMILY</span><h3>Kids’ cuts</h3><p>Patient barbers and a fun car chair help make haircut day a little easier for younger guests.</p></article><article class="service"><span class="service-num">04 / THE FINISH</span><h3>Beard &amp; shave</h3><p>Beard trims, shaves, and the kind of warm-towel finish customers love to come back for.</p></article></div><p class="fine">For current service options and pricing, give the shop a call.</p></div></section>
-<section class="listen wrap"><div class="consult-art" role="img" aria-label="Line illustration of a barber consulting with a customer"><svg viewBox="0 0 600 470" fill="none" aria-hidden="true"><circle cx="300" cy="228" r="155" stroke="#294338" stroke-opacity=".2"/><circle cx="300" cy="228" r="124" stroke="#294338" stroke-opacity=".14" stroke-dasharray="2 8"/><path d="M130 354h340M187 350c6-61 47-99 113-99 65 0 106 38 113 99" stroke="#294338" stroke-width="2"/><path d="M244 189c0-40 25-71 58-71 34 0 60 31 60 71v24c0 35-26 63-60 63-33 0-58-28-58-63v-24Z" fill="#F3F0E8" stroke="#294338" stroke-width="2"/><path d="M247 186c14-24 37-37 66-37 19 0 34 5 48 17M249 207c16-6 30-19 39-37M275 218h1M329 218h1M288 244c8 7 18 7 26 0" stroke="#294338" stroke-width="2"/><path d="M264 281v22c0 14-10 25-24 29l-40 12M337 280v21c0 13 10 25 24 29l40 14M188 349c4-30 19-53 44-67l34 31 35 13 34-13 33-31c26 15 41 37 45 67" stroke="#294338" stroke-width="2"/><path d="M176 177c-25 12-38 36-38 69 0 36 18 58 48 64M416 172c27 13 42 38 42 72 0 34-17 57-46 65M173 176l-19-12M419 171l18-13" stroke="#A27E48" stroke-width="2"/></svg><div class="consult-caption"><b>Before the cut,<br>we listen.</b><span>The T&amp;H way</span></div></div><div class="listen-copy"><div class="label">A cut that feels like you</div><h2>Say what you want. We’ll take it from there.</h2><p>Getting the details right starts with a good conversation. If you have a specific style in mind, bring a reference photo and talk through the shape, length, and finish before your cut begins.</p><ul class="promises"><li>Tell us what you want to keep, change, or clean up.</li><li>Ask questions if you’re trying a style for the first time.</li><li>Take a breath, enjoy the chair, and leave feeling refreshed.</li></ul></div></section>
-<section class="family"><div class="family-inner wrap"><div><div class="label">Good cuts for little people, too</div><h2>First haircut or fiftieth, everyone gets a warm welcome.</h2><p>Families come in together, and younger guests have a fun car chair to make haircut time feel more like an adventure. Bring your crew by when it works for you.</p><a class="btn secondary" href="tel:+15713125582">Ask about a kids’ cut ↗</a></div><div class="family-mark">A comfortable place for the whole family.<span>Thoughtful cuts · friendly faces</span></div></div></section>
-<section class="reviews wrap" id="reviews"><div class="heading"><div><div class="label">From the neighborhood</div><h2>Good people. Good cuts. Good reason to return.</h2></div><div class="rating"><b>4.6</b><span><em>★★★★★</em>Google rating<br>236 reviews</span></div></div><div class="review-grid"><article class="review"><div class="stars">★★★★★</div><blockquote>“The nicest people ever and consistently give a good cut.”</blockquote><cite>MrAxolotl · Google review</cite></article><article class="review"><div class="stars">★★★★★</div><blockquote>“I’ve always been happy with my cut.”</blockquote><cite>Johnny Parker Lee · Google review</cite></article><article class="review"><div class="stars">★★★★★</div><blockquote>“They handled it professionally and made sure I left happy with the result.”</blockquote><cite>Alec M. Ross · Google review</cite></article></div><a class="text-link" href="https://business.google.com/v/t-h-barbershop/016029630305889704865/cc15/_/" target="_blank" rel="noopener noreferrer">Read more Google reviews <span>↗</span></a></section>
-<section class="visit-section" id="visit"><div class="visit wrap"><div class="visit-copy"><div class="label">Come on in</div><h2>Your chair is waiting.</h2><p>We’re at the Shoppes at Summit Centre on King Street. Walk in or call ahead to make an appointment.</p><a class="contact" href="https://maps.google.com/?q=4656B+King+St,+Alexandria,+VA+22302" target="_blank" rel="noopener noreferrer"><i>⌖</i><span><b>Find the shop</b>4656B King St<br>Alexandria, VA 22302</span></a><a class="contact" href="tel:+15713125582"><i>↗</i><span><b>Give us a call</b>(571) 312-5582</span></a><div class="visit-actions"><a class="btn primary" href="tel:+15713125582">Call to book</a><a class="btn secondary" href="https://maps.google.com/?q=4656B+King+St,+Alexandria,+VA+22302" target="_blank" rel="noopener noreferrer">Get directions</a></div></div><div class="hours"><h3>When to stop by</h3><ul><li><b>Monday</b><span>8:00 am – 7:00 pm</span></li><li><b>Tuesday</b><span>8:00 am – 7:00 pm</span></li><li><b>Wednesday</b><span>8:00 am – 7:00 pm</span></li><li><b>Thursday</b><span>8:00 am – 7:00 pm</span></li><li><b>Friday</b><span>8:00 am – 7:00 pm</span></li><li><b>Saturday</b><span>8:00 am – 6:00 pm</span></li><li><b>Sunday</b><span>9:00 am – 6:00 pm</span></li></ul><small>Free parking is available at Shoppes at Summit Centre.</small></div></div></section>
-<section class="faq-section"><div class="faq wrap"><div><div class="label">A few quick answers</div><h2>Before you take a seat.</h2></div><div class="faq-list"><details><summary>Do you take walk-ins?</summary><p>Yes. Walk-ins are welcome, and appointments are available too. Call the shop if you’d like to check the current wait.</p></details><details><summary>Can I bring a photo of the style I want?</summary><p>Absolutely. A reference photo is a helpful starting point. Talk through the length, shape, and finish with your barber before the cut.</p></details><details><summary>Do you cut kids’ hair?</summary><p>Yes. Families visit T&amp;H for kids’ cuts, and there’s a car chair to help younger guests feel at ease.</p></details><details><summary>How much do services cost?</summary><p>Call the shop for current service options and pricing: <a href="tel:+15713125582">(571) 312-5582</a>.</p></details></div></div></section>
-<section class="cta"><div class="label">Your next good cut</div><h2>Make a little time for yourself.</h2><p>Walk in when it works or call T&amp;H to set up an appointment.</p><a class="btn primary" href="tel:+15713125582">Call T&amp;H ↗</a></section>
-</main><footer><div class="footer"><div><b>T&amp;H Barbershop</b><small>Good people · Good cuts · Alexandria, VA</small></div><p>4656B King St, Alexandria, VA 22302<br><a href="tel:+15713125582">(571) 312-5582</a></p></div></footer>
-<a class="mobile-call" href="tel:+15713125582">Call to book ↗</a>
-<script>const button=document.querySelector(".menu"),nav=document.querySelector("#links");button.addEventListener("click",()=>{const open=nav.classList.toggle("open");button.setAttribute("aria-expanded",String(open));button.setAttribute("aria-label",open?"Close navigation":"Open navigation")});nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{nav.classList.remove("open");button.setAttribute("aria-expanded","false");button.setAttribute("aria-label","Open navigation")}));</script>
-</body></html>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topline">
+    Alexandria, Virginia <span aria-hidden="true">·</span> <strong>Walk-ins welcome</strong>
+    <span aria-hidden="true">·</span> Appointments available
+  </div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="T and H Barbershop home">
+        <span class="brand-mark" aria-hidden="true">T&amp;H</span>
+        <span class="brand-name">T&amp;H Barbershop<small>King Street · Alexandria</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M3 7h18M3 12h18M3 17h18"></path>
+        </svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about">Our shop</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Find us</a>
+        <a class="nav-call" href="tel:+15713125582">Call to book <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div>
+        <div class="eyebrow">A neighborhood chair since 1995</div>
+        <h1>Look sharp.<br>Feel <em>at home.</em></h1>
+        <p class="hero-copy">
+          A fresh cut, a warm welcome, and a little time to yourself.
+          Come in for a familiar favorite or talk through a new style with your barber.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="tel:+15713125582">Call to book <span class="button-arrow" aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#visit">Walk in when it works</a>
+        </div>
+        <div class="hero-proof" aria-label="Rated 4.6 out of 5 from 236 Google reviews">
+          <span class="hero-stars" aria-hidden="true">★★★★★</span>
+          <p><strong>4.6 out of 5</strong><br>from 236 Google reviews</p>
+        </div>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="An illustrated vintage barber chair in a deep green setting">
+        <div class="art-topline"><span>The T&amp;H experience</span><span>Alexandria, VA</span></div>
+        <div class="art-stamp">A GOOD<br>DAY FOR<br>A CUT</div>
+        <svg class="art-illustration" viewBox="0 0 460 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="230" cy="250" r="165" stroke="#D8BD8B" stroke-opacity=".22"/>
+          <circle cx="230" cy="250" r="145" stroke="#D8BD8B" stroke-opacity=".12" stroke-dasharray="2 9"/>
+          <path d="M230 75v22M230 403v22M55 250h22M383 250h22" stroke="#D8BD8B" stroke-opacity=".44"/>
+          <path d="M230 105c-69 0-126 56-126 125v14h252v-14c0-69-57-125-126-125Z" fill="#D8BD8B" fill-opacity=".08" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M126 240h208v39H126z" fill="#293B30" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M142 279v30c0 9 7 16 16 16h144c9 0 16-7 16-16v-30" fill="#20352A" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M153 325v21c0 7 6 13 13 13h128c7 0 13-6 13-13v-21" fill="#31483A" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M132 240v-15c0-6 5-11 11-11h184c6 0 11 5 11 11v15" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M143 233h-21c-13 0-23-10-23-23v-9c0-7 6-13 13-13h24" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M317 233h21c13 0 23-10 23-23v-9c0-7-6-13-13-13h-24" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M162 357v22c0 8-6 14-14 14h-13v10h190v-10h-13c-8 0-14-6-14-14v-22" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M230 402v26M179 428h102M230 428l-52 25M230 428l52 25" stroke="#D8BD8B" stroke-width="2"/>
+          <circle cx="170" cy="456" r="8" fill="#BC9861"/>
+          <circle cx="290" cy="456" r="8" fill="#BC9861"/>
+          <circle cx="230" cy="428" r="8" fill="#BC9861"/>
+          <path d="M170 456h120" stroke="#D8BD8B" stroke-width="2"/>
+          <path d="M188 163c10-10 24-16 42-16 18 0 32 6 42 16" stroke="#D8BD8B" stroke-opacity=".58"/>
+          <path d="M188 182h84" stroke="#D8BD8B" stroke-opacity=".35"/>
+          <path d="M230 119v12M118 250h12M330 250h12" stroke="#D8BD8B" stroke-opacity=".55"/>
+          <path d="M89 341c-9 15-14 33-14 52M371 341c9 15 14 33 14 52" stroke="#D8BD8B" stroke-opacity=".27"/>
+        </svg>
+        <div class="art-note">A good cut<br>starts with a hello.</div>
+        <div class="art-bottomline"><span>Good people · good cuts</span><span>Since ’95</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="What to expect at T and H">
+      <div class="trust-inner">
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">✳</span><span><strong>Since 1995</strong>A neighborhood tradition</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">✦</span><span><strong>4.6 Google rating</strong>236 customer reviews</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">⌂</span><span><strong>Walk-ins welcome</strong>Appointments, too</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">↗</span><span><strong>Easy to get to</strong>Free, ample parking</span></div>
+      </div>
+    </section>
+
+    <section class="section intro" id="about">
+      <div>
+        <div class="section-label">A little more than a haircut</div>
+        <h2>Your neighborhood shop, with room to settle in.</h2>
+      </div>
+      <div class="intro-body">
+        <p>
+          T&amp;H is an independent barbershop on King Street, built around the simple things:
+          good conversation, thoughtful service, and a cut that feels like you.
+        </p>
+        <p>
+          Stop by between errands or make an appointment. Whether you’re a regular, trying
+          a new look, or bringing your little one in for a first cut, you’ll find a friendly
+          place to take a seat.
+        </p>
+        <a class="text-link" href="#services">Find your next cut <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-inner">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">The chair menu</div>
+            <h2>A good cut for the way you wear it.</h2>
+          </div>
+          <p>Not sure what to ask for? Bring a photo, tell us what you like, and talk it through with your barber.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01 / THE EVERYDAY</span>
+            <h3>Classic cuts</h3>
+            <p>A tidy trim, a shape-up, or a new look. Tell us what you’re after and we’ll get on the same page.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02 / THE BLEND</span>
+            <h3>Fades &amp; tapers</h3>
+            <p>From a soft taper to a close fade, talk through the length and finish before the first snip.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03 / THE FAMILY</span>
+            <h3>Kids’ cuts</h3>
+            <p>Patient barbers and a fun car chair help make haircut day a little easier for younger guests.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04 / THE FINISH</span>
+            <h3>Beard &amp; shave</h3>
+            <p>Beard trims, shaves, and the kind of warm-towel finish customers love to come back for.</p>
+          </article>
+        </div>
+        <p class="service-note">For current service options and pricing, give the shop a call.</p>
+      </div>
+    </section>
+
+    <section class="section listening">
+      <div class="listening-art" role="img" aria-label="Simple line illustration of a barber consulting with a customer">
+        <svg viewBox="0 0 600 470" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="300" cy="228" r="155" stroke="#294338" stroke-opacity=".2"/>
+          <circle cx="300" cy="228" r="124" stroke="#294338" stroke-opacity=".14" stroke-dasharray="2 8"/>
+          <path d="M130 354h340" stroke="#294338" stroke-opacity=".35"/>
+          <path d="M187 350c6-61 47-99 113-99 65 0 106 38 113 99" fill="#294338" fill-opacity=".12" stroke="#294338" stroke-width="2"/>
+          <path d="M244 189c0-40 25-71 58-71 34 0 60 31 60 71v24c0 35-26 63-60 63-33 0-58-28-58-63v-24Z" fill="#F3F0E8" stroke="#294338" stroke-width="2"/>
+          <path d="M247 186c14-24 37-37 66-37 19 0 34 5 48 17M249 207c16-6 30-19 39-37" stroke="#294338" stroke-width="2"/>
+          <path d="M275 218h1M329 218h1" stroke="#294338" stroke-width="5" stroke-linecap="round"/>
+          <path d="M288 244c8 7 18 7 26 0" stroke="#294338" stroke-width="2" stroke-linecap="round"/>
+          <path d="M264 281v22c0 14-10 25-24 29l-40 12M337 280v21c0 13 10 25 24 29l40 14" stroke="#294338" stroke-width="2"/>
+          <path d="M188 349c4-30 19-53 44-67l34 31 35 13 34-13 33-31c26 15 41 37 45 67" fill="#294338" fill-opacity=".1" stroke="#294338" stroke-width="2"/>
+          <path d="M176 177c-25 12-38 36-38 69 0 36 18 58 48 64M416 172c27 13 42 38 42 72 0 34-17 57-46 65" stroke="#A27E48" stroke-width="2"/>
+          <path d="M173 176l-19-12M419 171l18-13" stroke="#A27E48" stroke-width="2"/>
+          <path d="M117 374h366" stroke="#294338" stroke-opacity=".2"/>
+          <path d="M153 390h294" stroke="#294338" stroke-opacity=".12"/>
+        </svg>
+        <div class="listening-note">
+          <strong>Before the cut,<br>we listen.</strong>
+          <span>The T&amp;H way</span>
+        </div>
+      </div>
+      <div class="listening-copy">
+        <div class="section-label">A cut that feels like you</div>
+        <h2>Say what you want. We’ll take it from there.</h2>
+        <p>
+          Getting the details right starts with a good conversation. If you have a specific
+          style in mind, bring a reference photo and talk through the shape, length, and finish
+          before your cut begins.
+        </p>
+        <ul class="promise-list">
+          <li>Tell us what you want to keep, change, or clean up.</li>
+          <li>Ask questions if you’re trying a style for the first time.</li>
+          <li>Take a breath, enjoy the chair, and leave feeling refreshed.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="family-band">
+      <div class="family-inner">
+        <div class="family-copy">
+          <div class="section-label">Good cuts for little people, too</div>
+          <h2>First haircut or fiftieth, everyone gets a warm welcome.</h2>
+          <p>
+            Families come in together, and younger guests have a fun car chair to make
+            haircut time feel more like an adventure. Bring your crew by when it works for you.
+          </p>
+          <a class="button button-secondary" href="tel:+15713125582">Ask about a kids’ cut <span class="button-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading reviews-heading">
+        <div>
+          <div class="section-label">From the neighborhood</div>
+          <h2>Good people. Good cuts. Good reason to return.</h2>
+        </div>
+        <div class="rating-lockup" aria-label="Rated 4.6 out of 5 on Google">
+          <span class="number">4.6</span>
+          <span class="detail"><strong>★★★★★</strong>Google rating<br>236 reviews</span>
+        </div>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“The nicest people ever and consistently give a good cut.”</blockquote>
+          <cite>MrAxolotl · Google review</cite>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“They are fast, efficient, &amp; professional.”</blockquote>
+          <cite>Charlie Kae · Google review</cite>
+        </article>
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“They handled it professionally and made sure I left happy with the result.”</blockquote>
+          <cite>Alec M. Ross · Google review</cite>
+        </article>
+      </div>
+      <a class="text-link reviews-link" href="https://business.google.com/v/t-h-barbershop/016029630305889704865/cc15/_/" target="_blank" rel="noopener noreferrer">
+        Read more Google reviews <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-inner">
+        <div class="visit-copy">
+          <div class="section-label">Come on in</div>
+          <h2>Your chair is waiting.</h2>
+          <p>We’re at the Shoppes at Summit Centre on King Street. Walk in or call ahead to make an appointment.</p>
+          <a class="contact-line" href="https://maps.google.com/?q=4656B+King+St,+Alexandria,+VA+22302" target="_blank" rel="noopener noreferrer">
+            <span class="symbol" aria-hidden="true">⌖</span>
+            <span><strong>Find the shop</strong>4656B King St<br>Alexandria, VA 22302</span>
+          </a>
+          <a class="contact-line" href="tel:+15713125582">
+            <span class="symbol" aria-hidden="true">↗</span>
+            <span><strong>Give us a call</strong>(571) 312-5582</span>
+          </a>
+          <div class="visit-actions">
+            <a class="button button-primary" href="tel:+15713125582">Call to book</a>
+            <a class="button button-secondary" href="https://maps.google.com/?q=4656B+King+St,+Alexandria,+VA+22302" target="_blank" rel="noopener noreferrer">Get directions</a>
+          </div>
+        </div>
+        <div class="hours-card">
+          <h3>When to stop by</h3>
+          <ul class="hours-list">
+            <li><strong>Monday</strong><span>8:00 am – 7:00 pm</span></li>
+            <li><strong>Tuesday</strong><span>8:00 am – 7:00 pm</span></li>
+            <li><strong>Wednesday</strong><span>8:00 am – 7:00 pm</span></li>
+            <li><strong>Thursday</strong><span>8:00 am – 7:00 pm</span></li>
+            <li><strong>Friday</strong><span>8:00 am – 7:00 pm</span></li>
+            <li><strong>Saturday</strong><span>8:00 am – 6:00 pm</span></li>
+            <li><strong>Sunday</strong><span>9:00 am – 6:00 pm</span></li>
+          </ul>
+          <p class="hours-footnote">Free parking is available at Shoppes at Summit Centre.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="faq-inner">
+        <div class="faq-intro">
+          <div class="section-label">A few quick answers</div>
+          <h2>Before you take a seat.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do you take walk-ins?</summary>
+            <p>Yes. Walk-ins are welcome, and appointments are available too. Call the shop if you’d like to check the current wait.</p>
+          </details>
+          <details>
+            <summary>Can I bring a photo of the style I want?</summary>
+            <p>Absolutely. A reference photo is a helpful starting point. Talk through the length, shape, and finish with your barber before the cut.</p>
+          </details>
+          <details>
+            <summary>Do you cut kids’ hair?</summary>
+            <p>Yes. Families visit T&amp;H for kids’ cuts, and there’s a car chair to help younger guests feel at ease.</p>
+          </details>
+          <details>
+            <summary>How much do services cost?</summary>
+            <p>Call the shop for current service options and pricing: <a href="tel:+15713125582">(571) 312-5582</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="section-label">Your next good cut</div>
+      <h2>Make a little time for yourself.</h2>
+      <p>Walk in when it works or call T&amp;H to set up an appointment.</p>
+      <a class="button button-primary" href="tel:+15713125582">Call T&amp;H <span class="button-arrow" aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">T&amp;H Barbershop<small>Good people · Good cuts · Alexandria, VA</small></div>
+      <p class="footer-note">
+        4656B King St, Alexandria, VA 22302<br>
+        <a href="tel:+15713125582">(571) 312-5582</a>
+      </p>
+    </div>
+  </footer>
+
+  <a class="mobile-call" href="tel:+15713125582">Call to book <span aria-hidden="true">↗</span></a>
+
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("#nav-links");
+
+    toggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    });
+
+    nav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open navigation");
+      });
+    });
+  </script>
+</body>
+</html>
